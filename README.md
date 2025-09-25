@@ -1,3 +1,4 @@
+![logo_teal_horizontal](https://github.com/user-attachments/assets/b94cfbf5-6799-462e-bad9-36b3c3ffbe85)
 # Advanced Shopify to WooCommerce Importer
 
 A powerful WordPress plugin that migrates products and collections from Shopify to WooCommerce using the Shopify Admin API with advanced features like duplicate protection, error handling, and real-time progress tracking.
