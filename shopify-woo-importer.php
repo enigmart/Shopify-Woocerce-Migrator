@@ -3,7 +3,7 @@
  * Plugin Name: Advanced Shopify to WooCommerce Importer
  * Description: Εισάγει προϊόντα, κατηγορίες και όλα τα δεδομένα από Shopify στο WooCommerce μέσω Shopify Admin API.
  * Version: 1.0
- * Author: Your Name
+ * Author: enigmart
  */
 
 // Prevent direct access
